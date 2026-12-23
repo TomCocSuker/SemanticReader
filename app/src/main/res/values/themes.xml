@@ -1,0 +1,150 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.SemanticReader.Base" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">?attr/colorAppSurfaceStart</item>
+        <item name="colorPrimary">?attr/colorGlassAccentStrong</item>
+        <item name="colorOnPrimary">?attr/colorGlassOnAccent</item>
+        <item name="colorSecondary">?attr/colorGlassAccent</item>
+        <item name="colorTertiary">?attr/colorGlassPanelStrong</item>
+        <item name="colorOnSurface">?attr/colorGlassTextPrimary</item>
+        <item name="colorSurface">?attr/colorDialogInput</item>
+    </style>
+
+    <style name="Theme.SemanticReader" parent="Theme.SemanticReader.Ocean" />
+
+    <style name="Theme.SemanticReader.Ocean" parent="Theme.SemanticReader.Base">
+        <item name="colorGlassOnAccent">#08243C</item>
+        <item name="colorGlassTextPrimary">#F8FAFF</item>
+        <item name="colorGlassTextSecondary">#A9C3D9</item>
+        <item name="colorGlassStroke">#66A9DEFF</item>
+        <item name="colorGlassStrokeSoft">#369DD3F0</item>
+        <item name="colorGlassAccent">#93D5FF</item>
+        <item name="colorGlassAccentStrong">#62C6FF</item>
+        <item name="colorGlassAccentDeep">#1D4E75</item>
+        <item name="colorGlassOverlayStart">#2208111D</item>
+        <item name="colorGlassOverlayEnd">#32101C2C</item>
+        <item name="colorGlassPanel">#2DCAE8FF</item>
+        <item name="colorGlassPanelStrong">#42D9F1FF</item>
+        <item name="colorChipChecked">#66A8DCFF</item>
+        <item name="colorChipUnchecked">#18B5DEFF</item>
+        <item name="colorButtonUnchecked">#1CC5E7FF</item>
+        <item name="colorSearchHeaderStart">#C347556A</item>
+        <item name="colorSearchHeaderEnd">#C03D495B</item>
+        <item name="colorPanelMatteStart">#CC334258</item>
+        <item name="colorPanelMatteEnd">#D12B384C</item>
+        <item name="colorLibraryCardStart">#D1273548</item>
+        <item name="colorLibraryCardEnd">#D91A2637</item>
+        <item name="colorSheetMatteStart">#E0182435</item>
+        <item name="colorSheetMatteEnd">#E60F1927</item>
+        <item name="colorDialogInput">#CC2B384C</item>
+        <item name="colorPageStart">#26D7EEFF</item>
+        <item name="colorPageEnd">#1298C8EA</item>
+        <item name="colorAppSurfaceStart">#0C1420</item>
+        <item name="colorAppSurfaceEnd">#161E2E</item>
+        <item name="colorAppGlowOne">#104E8FD6</item>
+        <item name="colorAppGlowTwo">#0C3873B7</item>
+    </style>
+
+    <style name="Theme.SemanticReader.Aurora" parent="Theme.SemanticReader.Base">
+        <item name="colorGlassOnAccent">#062B25</item>
+        <item name="colorGlassTextPrimary">#F4FFFC</item>
+        <item name="colorGlassTextSecondary">#A6D7D2</item>
+        <item name="colorGlassStroke">#66A2FFE4</item>
+        <item name="colorGlassStrokeSoft">#3690F2D8</item>
+        <item name="colorGlassAccent">#7CF4E5</item>
+        <item name="colorGlassAccentStrong">#55E8D6</item>
+        <item name="colorGlassAccentDeep">#1C665D</item>
+        <item name="colorGlassOverlayStart">#22091418</item>
+        <item name="colorGlassOverlayEnd">#32101A24</item>
+        <item name="colorGlassPanel">#2DB6FFE8</item>
+        <item name="colorGlassPanelStrong">#4297FFE0</item>
+        <item name="colorChipChecked">#6686F0E4</item>
+        <item name="colorChipUnchecked">#1881E7DB</item>
+        <item name="colorButtonUnchecked">#1C8EEEDC</item>
+        <item name="colorSearchHeaderStart">#C33F5C64</item>
+        <item name="colorSearchHeaderEnd">#C0344C53</item>
+        <item name="colorPanelMatteStart">#CC304854</item>
+        <item name="colorPanelMatteEnd">#D1283E47</item>
+        <item name="colorLibraryCardStart">#D1243944</item>
+        <item name="colorLibraryCardEnd">#D9182B33</item>
+        <item name="colorSheetMatteStart">#E0152430</item>
+        <item name="colorSheetMatteEnd">#E60E1A23</item>
+        <item name="colorDialogInput">#CC263C46</item>
+        <item name="colorPageStart">#26AFFFF2</item>
+        <item name="colorPageEnd">#1296D8CB</item>
+        <item name="colorAppSurfaceStart">#0A1518</item>
+        <item name="colorAppSurfaceEnd">#142229</item>
+        <item name="colorAppGlowOne">#1037C5B8</item>
+        <item name="colorAppGlowTwo">#0C35A89D</item>
+    </style>
+
+    <style name="Theme.SemanticReader.Emerald" parent="Theme.SemanticReader.Base">
+        <item name="colorGlassOnAccent">#0B281A</item>
+        <item name="colorGlassTextPrimary">#F7FFF9</item>
+        <item name="colorGlassTextSecondary">#B2D8C0</item>
+        <item name="colorGlassStroke">#6696E1B3</item>
+        <item name="colorGlassStrokeSoft">#3686C59A</item>
+        <item name="colorGlassAccent">#89E5A4</item>
+        <item name="colorGlassAccentStrong">#66D58E</item>
+        <item name="colorGlassAccentDeep">#275E3E</item>
+        <item name="colorGlassOverlayStart">#220A1410</item>
+        <item name="colorGlassOverlayEnd">#32101C16</item>
+        <item name="colorGlassPanel">#2DA9E8C0</item>
+        <item name="colorGlassPanelStrong">#42C2F1D0</item>
+        <item name="colorChipChecked">#6698D9AF</item>
+        <item name="colorChipUnchecked">#1898D1AF</item>
+        <item name="colorButtonUnchecked">#1CA7DAB7</item>
+        <item name="colorSearchHeaderStart">#C3455A50</item>
+        <item name="colorSearchHeaderEnd">#C03B4F46</item>
+        <item name="colorPanelMatteStart">#CC32483F</item>
+        <item name="colorPanelMatteEnd">#D1293C34</item>
+        <item name="colorLibraryCardStart">#D1273A31</item>
+        <item name="colorLibraryCardEnd">#D91B2A24</item>
+        <item name="colorSheetMatteStart">#E018261F</item>
+        <item name="colorSheetMatteEnd">#E6101D18</item>
+        <item name="colorDialogInput">#CC2B3B34</item>
+        <item name="colorPageStart">#26B3F0C9</item>
+        <item name="colorPageEnd">#1292D1A9</item>
+        <item name="colorAppSurfaceStart">#0C1612</item>
+        <item name="colorAppSurfaceEnd">#18231C</item>
+        <item name="colorAppGlowOne">#1046A96D</item>
+        <item name="colorAppGlowTwo">#0C3D8B63</item>
+    </style>
+
+    <style name="Theme.SemanticReader.Rose" parent="Theme.SemanticReader.Base">
+        <item name="colorGlassOnAccent">#321420</item>
+        <item name="colorGlassTextPrimary">#FFF8FB</item>
+        <item name="colorGlassTextSecondary">#DAB7C9</item>
+        <item name="colorGlassStroke">#66E0A4C9</item>
+        <item name="colorGlassStrokeSoft">#36C888B1</item>
+        <item name="colorGlassAccent">#F1A2CF</item>
+        <item name="colorGlassAccentStrong">#E987BD</item>
+        <item name="colorGlassAccentDeep">#7A2951</item>
+        <item name="colorGlassOverlayStart">#220F0A14</item>
+        <item name="colorGlassOverlayEnd">#321B1020</item>
+        <item name="colorGlassPanel">#2DEAB5D8</item>
+        <item name="colorGlassPanelStrong">#42F0C7E3</item>
+        <item name="colorChipChecked">#66DDA2C5</item>
+        <item name="colorChipUnchecked">#18D495BE</item>
+        <item name="colorButtonUnchecked">#1CE2A7C8</item>
+        <item name="colorSearchHeaderStart">#C357465A</item>
+        <item name="colorSearchHeaderEnd">#C04B3D4F</item>
+        <item name="colorPanelMatteStart">#CC443347</item>
+        <item name="colorPanelMatteEnd">#D1382A3D</item>
+        <item name="colorLibraryCardStart">#D13A2740</item>
+        <item name="colorLibraryCardEnd">#D9271932</item>
+        <item name="colorSheetMatteStart">#E0281830</item>
+        <item name="colorSheetMatteEnd">#E61E1025</item>
+        <item name="colorDialogInput">#CC3A2B3F</item>
+        <item name="colorPageStart">#26F3C0DD</item>
+        <item name="colorPageEnd">#12D590BB</item>
+        <item name="colorAppSurfaceStart">#140C16</item>
+        <item name="colorAppSurfaceEnd">#201423</item>
+        <item name="colorAppGlowOne">#106C4DAA</item>
+        <item name="colorAppGlowTwo">#0C6F3F82</item>
+    </style>
+
+    <style name="ShapeAppearanceOverlay.SemanticReader.Dialog" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">28dp</item>
+    </style>
+</resources>

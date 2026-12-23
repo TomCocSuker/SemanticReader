@@ -1,0 +1,41 @@
+# Gradle / Android Studio
+.gradle/
+**/build/
+.idea/
+*.iml
+local.properties
+.externalNativeBuild/
+.cxx/
+captures/
+
+# Secrets, packaging and local data
+*.jks
+*.keystore
+*.p12
+*.pem
+.env
+.env.*
+*.apk
+*.aab
+*.apks
+*.log
+*.bak
+build_log*.txt
+build_errors*.txt
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Locally supplied ML assets (see README)
+/app/src/main/assets/*.onnx
+/app/src/main/assets/tokenizer.json
+/app/src/main/assets/tokenizer_config.json
+/app/src/main/assets/special_tokens_map.json
+/app/src/main/assets/reranker/
+*.onnx.data

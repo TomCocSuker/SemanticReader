@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="colorGlassOnAccent" format="color" />
+    <attr name="colorGlassTextPrimary" format="color" />
+    <attr name="colorGlassTextSecondary" format="color" />
+    <attr name="colorGlassStroke" format="color" />
+    <attr name="colorGlassStrokeSoft" format="color" />
+    <attr name="colorGlassAccent" format="color" />
+    <attr name="colorGlassAccentStrong" format="color" />
+    <attr name="colorGlassAccentDeep" format="color" />
+    <attr name="colorGlassOverlayStart" format="color" />
+    <attr name="colorGlassOverlayEnd" format="color" />
+    <attr name="colorGlassPanel" format="color" />
+    <attr name="colorGlassPanelStrong" format="color" />
+    <attr name="colorChipChecked" format="color" />
+    <attr name="colorChipUnchecked" format="color" />
+    <attr name="colorButtonUnchecked" format="color" />
+    <attr name="colorSearchHeaderStart" format="color" />
+    <attr name="colorSearchHeaderEnd" format="color" />
+    <attr name="colorPanelMatteStart" format="color" />
+    <attr name="colorPanelMatteEnd" format="color" />
+    <attr name="colorLibraryCardStart" format="color" />
+    <attr name="colorLibraryCardEnd" format="color" />
+    <attr name="colorSheetMatteStart" format="color" />
+    <attr name="colorSheetMatteEnd" format="color" />
+    <attr name="colorDialogInput" format="color" />
+    <attr name="colorPageStart" format="color" />
+    <attr name="colorPageEnd" format="color" />
+    <attr name="colorAppSurfaceStart" format="color" />
+    <attr name="colorAppSurfaceEnd" format="color" />
+    <attr name="colorAppGlowOne" format="color" />
+    <attr name="colorAppGlowTwo" format="color" />
+</resources>

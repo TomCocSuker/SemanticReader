@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Folder settings / manage icon: folder with a pencil/gear overlay -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Folder shape -->
+    <path
+        android:fillColor="?attr/colorOnSurface"
+        android:pathData="M10,4H4C2.9,4 2,4.9 2,6v12c0,1.1 0.9,2 2,2h16c1.1,0 2,-0.9 2,-2V8c0,-1.1 -0.9,-2 -2,-2h-8l-2,-2z"/>
+    <!-- Pencil (edit) mark overlay — small white pencil bottom-right -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18.5,14.5l-1,-1 1,-1 1,1 -1,1zM13,20v-1l4.5,-4.5 1,1L14,20h-1z"
+        android:alpha="0.85"/>
+</vector>
